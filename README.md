@@ -1,16 +1,27 @@
-## Hi there 👋
+## Hi there 👋 I'm Raghav
 
-<!--
-**raghavvmenon7/raghavvmenon7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student interested in **AI, ML systems, automation**, and building practical projects that solve real problems. I enjoy learning in public and improving my GitHub every day through meaningful work and micro-projects.
 
-Here are some ideas to get you started:
+### 🔧 Technical Interests
+- AI/ML: Regression, Classification, Model Tuning, Feature Engineering  
+- Data Engineering: ETL/ELT, Pipelines, Warehousing, SQL optimization  
+- Software Dev: Python automation, REST APIs, OOP, small full-stack tools  
+- Controls/Hardware: PLC/HMI basics, sensors, robotics concepts  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💼 Experience
+**Software Intern @ Tooling Trove**  
+Worked on automation, Power BI dashboards, Flask API improvements, and workflow testing.
+
+### 🚀 Projects
+- **Stock ETL Pipeline** – Python → MySQL → automated refresh & analytics  
+- **Market Data Warehouse** – star schema + Power BI dashboards + optimized SQL  
+- **AI Vision System** – OpenCV-based color/shape detection for inspection tasks  
+
+### 🌱 Currently learning
+Julia, ML interpretability, research-style coding, and building consistent open-source habits.
+
+### 📫 Reach me at
+**Email:** raghavmenon008@gmail.com  
+**LinkedIn | GitHub**  
+
+Thanks for visiting — feel free to explore my projects or connect!
